@@ -1,0 +1,14 @@
+# R session files
+.RData
+.Rhistory
+.Ruserdata
+.Rproj.user/
+
+# macOS
+.DS_Store
+
+# Computation output
+output/
+
+# Generated figures
+hist_density_eig_*.pdf

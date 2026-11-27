@@ -1,0 +1,20 @@
+{
+  "dataset": "sdss",
+  "url": "https://raw.githubusercontent.com/astroML/astroML-data/main/datasets/spec4000.npz",
+  "source_page": "https://www.astroml.org/user_guide/datasets.html",
+  "retrieved": "2026-09-26",
+  "bytes": 28466684,
+  "sha256": "a097ec92318b4d03a34be20cb1f5055b49f861c96c7c04282dcd7052ac10af51",
+  "local_raw_file": "raw/spec4000.npz",
+  "preprocessing_script": "preprocess.py",
+  "processed_files": [
+    {
+      "file": "sdss_blue_input.csv.gz",
+      "sha256": "42b5b4b871af7bac524510245c80c93e58e6313b09192cef9360f63326b3f2aa"
+    },
+    {
+      "file": "sdss_blue_retained_rows.txt",
+      "sha256": "fc5c5cc6f320dd8dd400291ce8fd86124bb742550016961bf6075b93da7a670f"
+    }
+  ]
+}

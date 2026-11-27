@@ -1,0 +1,15 @@
+Package: KPCA
+Type: Package
+Title: Kernel PCA Inference with Data-Dependent Bandwidth Selection
+Version: 0.1.0
+Authors@R: person("Xiaonan", "Liu", email = "liuxiaonan@stu.pku.edu.cn", role = c("aut", "cre"))
+Description: Implements simulation, bootstrap, and inference procedures for eigenvalues and spectral functionals of kernel matrices with data-dependent bandwidth selection.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports:
+    stats
+Suggests:
+    testthat
